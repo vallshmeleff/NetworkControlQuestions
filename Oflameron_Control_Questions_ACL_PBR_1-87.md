@@ -1,5 +1,7 @@
 # DEEP Questions — Network Control (Expanded)
 
+Source and additional materials: [Blog](https://controlquestions.blogspot.com/)
+
 ## OSPF — Configuration & Operation
 
 ### 1. Which command must be entered in global configuration mode to activate an OSPF process with an ID of 1?

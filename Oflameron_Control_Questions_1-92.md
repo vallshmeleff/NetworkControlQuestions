@@ -1,5 +1,7 @@
 # Valery Shmelev Network Control Questions
 
+Source and additional materials: [Blog](https://controlquestions.blogspot.com/)
+
 ## OSPF
 
 ### 1. Which command is used to restart the OSPF process without rebooting the router (for example, after changing the Router ID)?

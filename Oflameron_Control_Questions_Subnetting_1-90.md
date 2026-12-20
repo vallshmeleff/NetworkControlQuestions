@@ -1,5 +1,7 @@
 # Valery Shmelev Network Control Questions
 
+Source and additional materials: [Blog](https://controlquestions.blogspot.com/)
+
 ## IP Addressing & Subnetting
 
 ### 1. How many addresses can be assigned to hosts in a /28 subnet (255.255.255.240)?
